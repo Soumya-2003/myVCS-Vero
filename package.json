@@ -1,0 +1,19 @@
+{
+  "name": "vero",
+  "version": "1.0.0",
+  "description": "A simple VCS tool",
+  "type": "module",
+  "main": "vero.js",
+  "scripts": {
+    "start": "node vero.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Soumyadeep Mallick",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.1",
+    "diff": "^8.0.2"
+  }
+}
